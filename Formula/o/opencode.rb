@@ -1,8 +1,8 @@
 class Opencode < Formula
   desc "AI coding agent, built for the terminal"
   homepage "https://opencode.ai"
-  url "https://registry.npmjs.org/opencode-ai/-/opencode-ai-1.14.50.tgz"
-  sha256 "6e500379e574c0335364818beae346f99bd06491000c526e957e9349f126c240"
+  url "https://registry.npmjs.org/opencode-ai/-/opencode-ai-1.15.4.tgz"
+  sha256 "977b607ddf8947f426238fa3c4ee0c5559828cab27ef7afb57c46eb9de61e3bd"
   license "MIT"
 
   livecheck do
